@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lost & Found Report</title>
+
+  <style>
+    /* Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, #f7f7f7, #ffffff);
+      color: #222;
+      text-align: center;
+      padding: 30px 12px;
+      animation: fadeIn 1s ease-in-out forwards;
+    }
+
+    /* Container */
+    .container {
+      max-width: 620px;
+      margin: auto;
+      background: #fff;
+      padding: 24px 20px 28px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transform: translateY(20px);
+      opacity: 0;
+      animation: slideUp 0.8s ease-out forwards;
+      animation-delay: 0.3s;
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      margin-bottom: 10px;
+      animation: textPop 0.8s ease-out forwards;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #444;
+      margin-bottom: 18px;
+      animation: fadeIn 1.2s ease forwards;
+    }
+
+    /* Accent line */
+    .accent {
+      height: 4px;
+      width: 80px;
+      margin: 12px auto 20px;
+      border-radius: 4px;
+      background: linear-gradient(90deg, #ff6a00, #ffcc00);
+      animation: expand 0.7s ease-out forwards;
+    }
+
+    iframe {
+      width: 100%;
+      height: 820px;
+      border: none;
+      border-radius: 12px;
+      box-shadow: inset 0 2px 8px rgba(0,0,0,0.08);
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+      animation-delay: 0.6s;
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      color: #666;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes expand {
+      from { width: 0; }
+      to { width: 80px; }
+    }
+
+    @keyframes textPop {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Mobile tweaks */
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+      iframe {
+        height: 900px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>You’ve Found Him 🔍</h1>
+    <p>Help complete the <strong>Lost & Found Report</strong> and assist with a smooth return to Ajita.</p>
+
+    <div class="accent"></div>
+
+    <!-- Embedded Google Form -->
+    <iframe
+      src="https://docs.google.com/forms/d/e/1FAIpQLSdfnB_JEKfAdwUrt1b9XTZLwCOGJncIl0uIlNblY1mf77XqbQ/viewform?embedded=true"
+      loading="lazy">
+      Loading…
+    </iframe>
+
+    <footer>
+      No actual tracking. Just good humor ❤️
+    </footer>
+  </div>
+
+</body>
+</html>
